@@ -1,10 +1,13 @@
 import { Component, OnInit } from '@angular/core';
 import { QuotesService } from '../services/quotes.service';
 import { Quote } from '../models/quote';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-quotes',
-  imports: [],
+  standalone: true,
+  imports: [CommonModule, FormsModule],
   templateUrl: './quotes.component.html',
   styleUrl: './quotes.component.scss',
 })
