@@ -1,0 +1,13 @@
+<h1>Quotes</h1>
+
+<form (submit)="$event.preventDefault(); add()">
+  <input placeholder="Text" [(ngModel)]="text" name="text" />
+  <input placeholder="Author" [(ngModel)]="author" name="author" />
+  <button type="submit">Add</button>
+</form>
+
+<ul>
+  <li *ngFor="let q of quotes">
+    <strong>{{q.text}}</strong> {{q.author}}
+  </li>
+</ul>
